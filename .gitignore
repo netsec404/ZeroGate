@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# WireGuard configs and keys
+*.conf
+*_private.key
+*_public.key
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Backup files
+*.save
+
+# Ignore all PNGs except architecture diagram
+docs/*.png
+!docs/architecture.png
+
